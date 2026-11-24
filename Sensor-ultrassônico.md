@@ -1,6 +1,7 @@
 
 Montagem do sensor ultrassônico HC-SR04
  
+<img width="1201" height="1600" alt="imagem" src="https://github.com/user-attachments/assets/0f5897f4-3d60-41ce-aaec-1e917bb68050" />
 
 
 O sensor ultrassônico HC-SR04 funciona exatamente como o sonar de um morcego ou de um submarino, medindo a distância até um objeto sem precisar tocá-lo. Ele dispara um som muito agudo que o ouvido humano não consegue escutar e cronometra quanto tempo esse som demora para bater no obstáculos e voltar em forma de eco.

@@ -1,2 +1,2 @@
-<img width="1201" height="1600" alt="image" src="https://github.com/user-attachments/assets/43d2fd7d-5fa9-4e25-a26a-28613085d00d" />
+<img width="880" height="600" alt="image" src="https://github.com/user-attachments/assets/43d2fd7d-5fa9-4e25-a26a-28613085d00d" />
 A ponte H é um circuito eletrônico responsável pelo controle dos motores de corrente contínua (CC) do robô, permitindo controlar o sentido de rotação e o movimento das rodas. Nesse projeto, ela é utilizada para acionar os dois motores responsáveis pela locomoção do robô aspirador.

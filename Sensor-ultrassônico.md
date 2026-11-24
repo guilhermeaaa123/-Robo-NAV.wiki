@@ -1,7 +1,8 @@
 
 Montagem do sensor ultrassônico HC-SR04
  
-<img width="1366" height="510" alt="Robô NAV" src="https://github.com/user-attachments/assets/57875fc4-ae02-4962-90c5-58bf571988db" />
+
+<img width="512" height="226" alt="CERRISSETESONARREDMENSIONADA (1)" src="https://github.com/user-attachments/assets/c10928c8-7c33-4ad1-b8a6-abb7f745e467" />
 
 
 
